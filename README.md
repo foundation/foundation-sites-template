@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Sites continues as [Yeti](https://github.com/foundation/yeti).
+
 # Foundation for Sites Template
 
 **Please open all issues with this template on the main [Foundation for Sites](https://github.com/zurb/foundation-sites/issues) repo.**
